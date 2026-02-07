@@ -1,0 +1,25 @@
+# Git ignore for a simple HTML/JS project
+
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+
+# environment
+.env
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+
+# editors
+.vscode/
+.idea/
+
+# other
+*.sublime-workspace
+*.sublime-project
